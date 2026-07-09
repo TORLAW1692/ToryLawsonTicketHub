@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Tory Lawson - Ticket Hub</string>
+    <string name="title">Concert Ticket Hub</string>
+    <string name="ticket_hint">Number of Tickets</string>
+    <string name="calculate_button">Calculate Cost</string>
+    <string name="total_cost">Total Cost:</string>
+
+    <string-array name="events">
+        <item>Pop Music Festival</item>
+        <item>Jazz Music Festival</item>
+        <item>Country Music Festival</item>
+    </string-array>
+</resources>
